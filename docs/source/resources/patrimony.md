@@ -28,3 +28,6 @@ A new chapter by Josep Batlló and R. de Plaen is in beta to give users
 help them to properly digitize them. This includes a review of analog seismogram morphology, time accuracy and time corrections, instrument transfer function
 determination and needed trace corrections for digitization. 
 
+See also: 
+
+Batlló, J., Merino, M.T. & Andrades, T. Introducing a tutorial for legacy seismograms preservation preceded by a short review of the long way to seismic recording. J Seismol 30, 109 (2026). https://doi.org/10.1007/s10950-026-10464-7
