@@ -45,10 +45,10 @@ at all career levels.
 This document is an open source community project to make progress on these goals. All contributions are welcomed.
 
 The docment is currently being maintained by:
-  * Lorraine Hwang
+  * Lorraine Hwang ([0000-0002-1021-3101](https://orcid.org/0000-0002-1021-3101))
 
 The following have contributed significantly to the content:
-  * Denise Kwong
+  * Denise Kwong, *University of California, Davis*
 
 ## References
 
