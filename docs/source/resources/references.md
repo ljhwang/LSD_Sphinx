@@ -64,6 +64,8 @@ Einarsson, Páll (2018). A short, incomplete history of analog seismographs in I
 
 Einarsson, Páll  and Jakobsson, Sigurður(2020). The analog seismgoram archives of Iceland: Scanning and the preservation of future research, JÖKULL 70, 72. doi: 0.33799/jokull2020.70.057. [Iceland](../find_data/organizations/IES-u-Iceland)
 
+Ekström, G., Lopez Luna, J. Seismograms and instrument-response functions for stations of the Lamont-IGY long-period seismograph network, 1957–1962. J Seismol 30, 71 (2026). https://doi.org/10.1007/s10950-026-10429-w. [LDO](../find_data/organizations/lamont-igy)
+
 Ferrari, G. ,Pino, N. A. (2003). EUROSEISMOS 2002-2003 a project for saving and studying historical seismograms in the Euro-mediterranean area, EGS - AGU - EUG Joint Assembly, https://ui.adsabs.harvard.edu/abs/2003EAEJA.....5274F. [EuroSeismos](../find_data/organizations/euroseismos)
 
 Fox, J. (2019). Preserving Ohio’s Historic Seismogram Collection: 83 Years of Global Seismology: 1909 – 1992

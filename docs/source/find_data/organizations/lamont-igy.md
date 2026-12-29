@@ -43,8 +43,8 @@ Pennsylvania|  Waynesburg | WAY| 39.902  | -80.185 | 1957-1963 | 3
 
 ## Instrumentation
 Includes: 
- *  LP $T_s=15$ seconds, $T_g=75$ 
- *  LG $T_s=15$ seconds, $T_g=7$ 
+ *  LP: Ts=15 seconds, Tg=75
+ *  LG: Ts=15 seconds, Tg=7
  
 
 ## Recording Medium
