@@ -58,7 +58,7 @@ See [Seismic Documentation](https://www.ign.es/web/archivo-datos-geofisicos/fond
 
 
 ## Recording Medium
-smoked paper *and other tuypes*
+smoked paper *and other tupes*
 
 
 ## Data Availability
@@ -71,4 +71,4 @@ For more information about this collection, please contact:  <blank>
 
 ## References
 
-Instituto Geográfico Nacional Geophysical Observatories https://www.ign.es/web/archivo-datos-geofisicos/observatorios-geofisicos-sismologicos. *last accessed 2026 December 29.*
+Instituto Geográfico Nacional Geophysical Observatories [https://www.ign.es/web/archivo-datos-geofisicos/observatorios-geofisicos-sismologico](https://www.ign.es/web/archivo-datos-geofisicos/observatorios-geofisicos-sismologicos). *last accessed 2026 December 29.*
