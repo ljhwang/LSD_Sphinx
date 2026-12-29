@@ -24,6 +24,7 @@ IAG-USaoPaulo.md
 icgc.md
 IES-u-Iceland.md
 jma.md
+lamont-igy.md
 romania.md
 SCSN.md
 UNAM.md
