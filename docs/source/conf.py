@@ -18,7 +18,7 @@ sys.path.insert(0, os.path.abspath('.'))
 # -- Project information -----------------------------------------------------
 
 project = 'LSD Sphinx'
-copyright = '2024, Lorraine J. Hwang'
+copyright = '2026, Lorraine J. Hwang'
 author = 'Lorraine J. Hwang'
 
 # The full version, including alpha/beta/rc tags
