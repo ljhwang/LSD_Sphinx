@@ -34,6 +34,8 @@ Batlló, Josep, Jose Antonio Jara, Maite Merino, Germán Solé, and Judith Unam
 Batlló, Josep, Antonio Villaseñor, Jose Antonio Jara, Maite Merino, Germán Solé, and Judith Unamuno (2021). Digital Preservation of Analogue Seismograms and Other Documents at
 Institut Cartogràfic i Geològic de Catalunya (ICGC), IAGA-IASPEI 2021, 21-27 August 2021, Hyderabad, India, 101. [ICGC](../find_data/organizations/icgc)
 
+Bent, A.L., Cassidy, J.F. The past, present, future and applications of Canada’s analog seismic data. J Seismol 30, 104 (2026). https://doi.org/10.1007/s10950-026-10417-0. [CNSN](../find_data/organizations/cnsn)
+
 Birkenhauser, H.F. Chapter IX John Carroll University Observatory Cleveland, Ohio. http://www.eas.slu.edu/eqc/eqc_history/JSA25/JSA_chpt09.pdf. [JCU](../find_data/stations/ohio)
 
 Brodsky, E. & Kanamori, H. (2011). Scans of the Caltech Archives. http://ds.iris.edu/seismoarchives/projects/Caltech_Seismograms.htm (last accessed 26 April 2020). [SCSN](../find_data/organizations/SCSN)
@@ -141,6 +143,8 @@ Seismo Archives. https://ds.iris.edu/seismo-archives/stations/puerto_rico/
 *Last accessed 14 January 2022*  [SJG, SJP, VQA](../find_data/stations/puerto_rico)
 
 SISMOS, http://sismos.rm.ingv.it/index.php. *Last accessed 9 February 2022*. [EuroSeismos](../find_data/organizations/euroseismos)
+
+Stevens, Anne E. (1980) History of some Canadian and adjacent American seismograph stations. Bulletin of the Seismological Society of America 70 (4): 1381–1393. doi: https://doi.org/10.1785/BSSA0700041381. [CNSN](../find_data/organizations/cnsn)
 
 Max Suter; Early Macroseismic Intensity Observations, Isoseismal Maps, and Instrumental Recordings of Earthquakes in Mexico (1888–1934): A Review. Seismological Research Letters 2025; doi: https://doi.org/10.1785/0220250157
 
