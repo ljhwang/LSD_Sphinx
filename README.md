@@ -1,5 +1,5 @@
 
-<img src="docs/source/touch-icon-192x192.png" width="10%" /> &nbsp;&nbsp;&nbsp;&nbsp; 
+<img src="docs/source/images/touch-icon-192x192.png" width="10%" /> &nbsp;&nbsp;&nbsp;&nbsp; 
 # Legacy Seismic Data
 
 <p align="center">
