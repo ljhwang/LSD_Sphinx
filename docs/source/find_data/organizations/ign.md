@@ -58,7 +58,7 @@ See [Seismic Documentation](https://www.ign.es/web/archivo-datos-geofisicos/fond
 
 
 ## Recording Medium
-smoked paper *and other tupes*
+smoked paper *and other types*
 
 
 ## Data Availability
